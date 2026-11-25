@@ -5,7 +5,7 @@
 #              two-cut-off derivation and performance, sample size, sources table
 # Inputs     : none (pure functions); show_sources() reads claims_ledger.csv
 # Outputs    : none (functions only)
-# Author     : Ignacio G. Ribelles
+# Author     : Ignacio Garcia Ribelles
 # Created    : 2026-10-16
 # Change log : 2026-10-16  IGR  Initial version
 #              2026-11-12  IGR  EP17 estimators: pooled SD by sample, small-sample

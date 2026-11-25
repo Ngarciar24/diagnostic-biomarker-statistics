@@ -5,7 +5,7 @@
 # Inputs     : R/helpers.R (derive_two_cutoffs)
 # Outputs    : mock_sap/data/locked_cutoffs.csv
 #              mock_sap/data/sim_ptau217.csv
-# Author     : Ignacio G. Ribelles
+# Author     : Ignacio Garcia Ribelles
 # Created    : 2026-10-16
 # Change log : 2026-10-16  IGR  Initial version
 # Notes      : Run from the repository root: Rscript mock_sap/simulate_study.R.

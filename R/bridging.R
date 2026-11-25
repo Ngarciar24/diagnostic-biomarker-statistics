@@ -4,7 +4,7 @@
 #              estimators of the treatment effect in CDx+ subjects (Chapter 8)
 # Inputs     : none (simulated data); uses rd_est() defined here and MASS::mvrnorm
 # Outputs    : none (functions only)
-# Author     : Ignacio G. Ribelles
+# Author     : Ignacio Garcia Ribelles
 # Created    : 2026-10-16
 # Change log : 2026-10-16  IGR  Initial version
 #              2026-11-12  IGR  Random-fraction tipping point replaced by a

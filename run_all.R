@@ -6,7 +6,7 @@
 # Inputs     : the repository; R packages from renv.lock; Quarto CLI; python3
 # Outputs    : _book/ (rendered book), outputs/sap_primary_endpoints.csv,
 #              outputs/qc/edit_checks.csv, outputs/qc/python_crosscheck.csv
-# Author     : Ignacio G. Ribelles
+# Author     : Ignacio Garcia Ribelles
 # Created    : 2026-11-12
 # Change log : 2026-11-12  IGR  Initial version
 #              2026-11-12  IGR  Stop if pytest is missing instead of skipping it
